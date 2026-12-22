@@ -1,5 +1,3 @@
-
-// Idempotent demo data: npm run seed
 require("dotenv").config();
 
 const mongoose = require("mongoose");
@@ -9,7 +7,7 @@ const User = require("../models/User");
 const Board = require("../models/Board");
 const Task = require("../models/Task");
 
-const PASSWORD = "Demo@1234";
+const PASSWORD = process.env.SEED_PASSWORD;
 const BOARD_NAME = "Website Redesign";
 
 const USERS = [
@@ -23,8 +21,13 @@ const run = async () => {
     throw new Error("MONGO_URI is not set (see .env.example)");
   }
 
+  if (!PASSWORD) {
+    throw new Error("SEED_PASSWORD is not set in .env");
+  }
+
   await mongoose.connect(process.env.MONGO_URI);
 
+  // Hash password only for newly created accounts.
   const hash = await bcrypt.hash(PASSWORD, 10);
 
   const users = await Promise.all(
@@ -97,12 +100,12 @@ const run = async () => {
   console.log("\nSeed complete.");
   console.log("Demo accounts:");
 
-  USERS.forEach((user, index) => {
+  USERS.forEach((user) => {
     console.log(`  ${user.name}: ${user.email}`);
   });
 
-  console.log(`\nPassword for newly created accounts: ${PASSWORD}`);
-  console.log(`Existing account passwords were preserved.`);
+  console.log("\nExisting account passwords were preserved.");
+  console.log("New accounts use the password configured in SEED_PASSWORD.");
   console.log(`\nBoard: "${BOARD_NAME}"`);
   console.log(`Tasks preserved: ${taskCount}\n`);
 
@@ -111,6 +114,6 @@ const run = async () => {
 
 run().catch(async (error) => {
   console.error("Seed failed:", error.message);
-  await mongoose.disconnect().catch(() => {});
+  await mongoose.disconnect().catch(() => { });
   process.exit(1);
 });

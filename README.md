@@ -4,6 +4,32 @@ A full-stack, real-time collaborative Kanban task management application built w
 
 TeamBoard helps teams organize projects, manage tasks, collaborate through comments, and share files, with role-based access control.
 
+## Screenshots
+
+### Sign In
+![TeamBoard Sign In](doc/screenshots/01-sign-in.png)
+
+### Board View
+![TeamBoard Board](doc/screenshots/02-board.png)
+
+### My Tasks
+![My Tasks](doc/screenshots/03-my-tasks.png)
+
+### Team Members and Roles
+![Team Members](doc/screenshots/04-team.png)
+
+### Task Dialog
+![Task Dialog](doc/screenshots/05-task-dialog.png)
+
+### Dark Mode
+![TeamBoard Dark Mode](doc/screenshots/06-dark.png)
+
+### Confirmation Dialog
+![Confirmation Dialog](doc/screenshots/07-confirm.png)
+
+### Mobile View
+![TeamBoard Mobile View](doc/screenshots/08-phone.png)
+
 ## Features
 
 ### Project and Task Management
@@ -178,7 +204,7 @@ The demo accounts are:
 | Alex | `alex.test@example.com` | Editor |
 | Viewer Test | `viewer.test@example.com` | Viewer |
 
-**Password for all three accounts:** `Demo@1234`
+**Demo credentials:** Configure the accounts using the seed script and your own local database.
 
 Log in with different accounts to explore role-based permissions and collaboration features.
 
