@@ -1,0 +1,185 @@
+/* ---------- shared page layout (My Tasks, Team) ---------- */
+
+.page-narrow {
+  max-width: 820px;
+}
+
+.card {
+  margin-bottom: 18px;
+  padding: 20px 22px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.card h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+  font-size: 1.02rem;
+}
+
+.card > .muted {
+  margin-bottom: 14px;
+}
+
+.card h2 + .inline-form {
+  margin-top: 12px;
+}
+
+.card-danger {
+  border-color: var(--danger-soft);
+}
+
+.card-danger h2 {
+  color: var(--danger);
+}
+
+.card-danger .btn {
+  margin-top: 6px;
+}
+
+.inline-form {
+  display: flex;
+  gap: 10px;
+}
+
+.inline-form select {
+  width: auto;
+  min-width: 120px;
+}
+
+/* ---------- members ---------- */
+
+.member-list {
+  margin-top: 8px;
+}
+
+.member-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 0;
+  border-top: 1px solid var(--border);
+}
+
+.member-row:first-child {
+  border-top: 0;
+}
+
+.member-info {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.member-info strong {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.member-row select {
+  width: auto;
+  min-width: 110px;
+}
+
+/* ---------- my tasks ---------- */
+
+.task-group {
+  margin-bottom: 26px;
+}
+
+.task-group h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+}
+
+.task-rows {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+.task-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 6px 14px 6px 6px;
+  border-top: 1px solid var(--border);
+}
+
+.task-row:first-child {
+  border-top: 0;
+}
+
+.task-row select {
+  width: auto;
+  min-width: 128px;
+  min-height: 34px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  font-size: 0.85rem;
+}
+
+.task-row-main {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  padding: 10px 8px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  text-align: left;
+  font-weight: 600;
+}
+
+.task-row-main:hover .task-row-title {
+  color: var(--primary);
+}
+
+.task-row-title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.priority-dot {
+  width: 9px;
+  height: 9px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--text-3);
+}
+
+.dot-high { background: var(--danger); }
+.dot-medium { background: var(--warning); }
+.dot-low { background: var(--success); }
+
+@media (max-width: 720px) {
+  .inline-form {
+    flex-direction: column;
+  }
+
+  .inline-form select {
+    width: 100%;
+  }
+
+  .task-row {
+    flex-wrap: wrap;
+  }
+
+  .task-row-main {
+    flex: 1 1 100%;
+  }
+}

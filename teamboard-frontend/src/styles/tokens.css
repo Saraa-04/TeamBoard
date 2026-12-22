@@ -1,0 +1,81 @@
+/* Design tokens. Light is the default; dark is set via data-theme="dark". */
+:root {
+  --font: "Inter Variable", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --bg: #f5f6fb;
+  --surface: #ffffff;
+  --surface-2: #f0f2f9;
+  --surface-hover: #eceefa;
+  --border: #e3e6f0;
+  --border-strong: #cfd4e4;
+
+  --text: #161a2e;
+  --text-2: #565d77;
+  --text-3: #8189a4;
+
+  --primary: #5b5bf0;
+  --primary-hover: #4a4ae0;
+  --primary-soft: #ececff;
+  --on-primary: #ffffff;
+
+  --danger: #dc3545;
+  --danger-soft: #fdecee;
+  --success: #12a06b;
+  --success-soft: #e3f7ef;
+  --warning: #d98a06;
+  --warning-soft: #fff4dc;
+
+  --status-todo: #8189a4;
+  --status-in-progress: #3b82f6;
+  --status-in-review: #f59e0b;
+  --status-done: #12a06b;
+
+  --sidebar-bg: #12142b;
+  --sidebar-text: #aab0d0;
+  --sidebar-text-strong: #ffffff;
+  --sidebar-hover: rgba(255, 255, 255, 0.07);
+  --sidebar-active: rgba(124, 124, 255, 0.2);
+
+  --shadow-sm: 0 1px 2px rgba(22, 26, 46, 0.06), 0 1px 3px rgba(22, 26, 46, 0.05);
+  --shadow-md: 0 4px 14px rgba(22, 26, 46, 0.08);
+  --shadow-lg: 0 24px 60px rgba(22, 26, 46, 0.25);
+
+  --radius-sm: 8px;
+  --radius: 12px;
+  --radius-lg: 16px;
+  --focus: 0 0 0 3px rgba(91, 91, 240, 0.35);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg: #0e1020;
+  --surface: #171a2e;
+  --surface-2: #1e2238;
+  --surface-hover: #262b47;
+  --border: #292e4a;
+  --border-strong: #3a4062;
+
+  --text: #eceefb;
+  --text-2: #a5abc8;
+  --text-3: #727a9a;
+
+  --primary: #7b7bff;
+  --primary-hover: #9292ff;
+  --primary-soft: #25254d;
+  --on-primary: #0e1020;
+
+  --danger: #ff6b78;
+  --danger-soft: #3a1c24;
+  --success: #3ecf98;
+  --success-soft: #14332a;
+  --warning: #f5b542;
+  --warning-soft: #3a2f14;
+
+  --sidebar-bg: #0a0b18;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 14px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.6);
+  --focus: 0 0 0 3px rgba(123, 123, 255, 0.45);
+}
